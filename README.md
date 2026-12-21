@@ -120,6 +120,10 @@ flowchart TD
 
 ![Resource Allocation](docs/images/allocation.png)
 
+![Budget Sensitivity](docs/images/budget_sensitivity.png)
+
+![Traffic Allocation](docs/images/traffic_allocation.png)
+
 ### Burst Traffic Simulation
 
 在真實測試流量上額外加入人工突發負載，以模擬短時間內網路需求大幅增加的情況。
@@ -138,6 +142,10 @@ flowchart TD
 ![Burst Traffic](docs/images/burst.png)
 
 ![Burst Allocation](docs/images/burst_allocation.png)
+
+![Burst Summary](docs/images/burst_summary.png)
+
+![Burst Stability](docs/images/burst_stability.png)
 
 上述流量圖展示個別序列的操作範例，表格則為十組序列的等權平均結果。
 
