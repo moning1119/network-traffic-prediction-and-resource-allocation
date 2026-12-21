@@ -271,4 +271,4 @@ Wu Jia-Xun (巫佳勳)
 Department of Computer Science and Information Engineering,
 National Changhua University of Education
 
-Independent learning project 
+Developed as an independent learning project with AI assistance.
